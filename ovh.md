@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "ovh" {
-  source = "git::https://github.com/ansforge/terraform-module-ovh-kms.git?ref=ovh/v1.0.0"
+  source = "git::https://github.com/ansforge/terraform-module-ovh-kms.git?ref=ovh/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -48,7 +48,6 @@ No modules.
 | <a name="input_identity_urns"></a> [identity\_urns](#input\_identity\_urns) | List of identity URNs allowed to use this credential. | `list(string)` | `[]` | no |
 | <a name="input_kms_key_name"></a> [kms\_key\_name](#input\_kms\_key\_name) | Name of the KMS key to create (informational). | `string` | `"ovh-kms-key"` | no |
 | <a name="input_kms_subsidiary"></a> [kms\_subsidiary](#input\_kms\_subsidiary) | OVH subsidiary for the KMS resource. | `string` | `"FR"` | no |
-| <a name="input_project_id"></a> [project\_id](#input\_project\_id) | OVH project id (optional). | `string` | `""` | no |
 | <a name="input_region"></a> [region](#input\_region) | OVH region for the KMS resource ('eu-west-rbx'). | `string` | `"eu-west-rbx"` | no |
 
 ## Outputs
@@ -68,6 +67,10 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2026-01-09)
+
+- :twisted_rightwards_arrows:**[PR #4](https://github.com/ansforge/terraform-module-ovh-kms/pull/4)** - refactor: parameterize OVH subsidiary and clean up unused variables
 
 ## `v1.0.0` (2026-01-06)
 

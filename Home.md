@@ -7,7 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [ovh](/ansforge/terraform-module-ovh-kms/wiki/ovh) | v1.0.0 |
+| [ovh](/ansforge/terraform-module-ovh-kms/wiki/ovh) | v1.0.1 |
 
 ## How to Use
 
