@@ -7,7 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [ovh](/ansforge/terraform-module-ovh-kms/wiki/ovh) | v1.0.1 |
+| [ovh](/ansforge/terraform-module-kms/wiki/ovh) | v1.0.1 |
 
 ## How to Use
 
@@ -16,7 +16,7 @@ usage and examples, refer to the documentation links provided in the table.
 
 ## Contributing
 If you would like to contribute to these modules or report issues, please visit the 
-[GitHub Repository](https://github.com/ansforge/terraform-module-ovh-kms) for more information.
+[GitHub Repository](https://github.com/ansforge/terraform-module-kms) for more information.
 
 ---
 

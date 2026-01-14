@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "ovh" {
-  source = "git::https://github.com/ansforge/terraform-module-ovh-kms.git?ref=ovh/v1.0.1"
+  source = "git::https://github.com/ansforge/terraform-module-kms.git?ref=ovh/v1.0.1"
 
   # See inputs below for additional required parameters
 }
